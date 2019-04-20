@@ -8,4 +8,4 @@ Es un proyecto Maven que usa las dependencias:
 
 Las clases Asignatura, Hora y Horaid estan creadas a partir de las tablas usadas en la BD, por ingeniería inversa usando Hibernate.
 
-En el paquete **Test Packages/horarios** se encuentra una batería de pruebas creadas con JUnit, para testear las clases **Horarios **y **manejaAsignatura**.
+En el paquete **Test Packages/horarios** se encuentra una batería de pruebas creadas con JUnit, para testear las clases **Horarios** y **manejaAsignatura**.
