@@ -1,0 +1,2 @@
+Welcome to the ConcursoSoftwareLibre_Horarios wiki!
+Aquí explicaremos mas a fondo el funcionamiento del programa.
