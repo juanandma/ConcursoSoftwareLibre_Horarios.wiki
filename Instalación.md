@@ -21,3 +21,4 @@ Descargar OpenJDK: http://jdk.java.net/12/
 Descargar Apache Netbeans: https://netbeans.apache.org/download/index.html
 
 Ya podemos usar la aplicación.
+https://horariosalumnosgrado.wordpress.com/recursos/
